@@ -77,6 +77,29 @@ const SK = {
     g.appendChild(t);
   },
 
+  wrap(g, txt, x, y, maxW, s, c, lineH) {
+    s = s || 20; c = c || SK.ink; lineH = lineH || s + 6;
+    const words = String(txt).split(' ');
+    const lines = [];
+    let line = '';
+    const measure = SK.el('text', { 'font-size': s, 'font-family': "'Gaegu', cursive" });
+    g.appendChild(measure);
+    for (const w of words) {
+      const test = line ? line + ' ' + w : w;
+      measure.textContent = test;
+      if (measure.getComputedTextLength() > maxW && line) {
+        lines.push(line);
+        line = w;
+      } else {
+        line = test;
+      }
+    }
+    if (line) lines.push(line);
+    g.removeChild(measure);
+    lines.forEach((ln, i) => SK.text(g, ln, x, y + i * lineH, s, c, 'left'));
+    return lines.length * lineH;
+  },
+
   dot(g, x, y, r, c) {
     g.appendChild(SK.el('circle', { cx: x, cy: y, r, fill: c || SK.ink }));
   },
@@ -116,7 +139,6 @@ const SK = {
     g.appendChild(wrap);
 
     if (kind === 'textbook') {
-      // open book, two pages
       SK.rectFill(wrap, 20, 50, 110, 130, '#f4efe6');
       SK.rect(wrap, 20, 50, 110, 130, SK.ink, 3);
       SK.rectFill(wrap, 130, 50, 110, 130, '#f4efe6');
@@ -149,14 +171,11 @@ const SK = {
       SK.line(wrap, 75, 106, 150, 106, SK.grey, 2, 0.6);
       SK.rect(wrap, 150, 80, 20, 24, SK.ink, 2);
     } else if (kind === 'mug') {
-      // handle behind body
       SK.circle(wrap, 190, 130, 30, SK.ink, 3);
-      // mug body over handle
       SK.rectFill(wrap, 60, 70, 120, 120, '#f4efe6');
       SK.rect(wrap, 60, 70, 120, 120, SK.ink, 3);
       SK.line(wrap, 60, 95, 180, 95, SK.ink, 2, 0.5);
       SK.text(wrap, 'work', 120, 140, 26);
-      // steam
       SK.line(wrap, 95, 55, 105, 40, SK.grey, 2, 0.6);
       SK.line(wrap, 125, 55, 135, 40, SK.grey, 2, 0.6);
       SK.line(wrap, 155, 55, 165, 40, SK.grey, 2, 0.6);
