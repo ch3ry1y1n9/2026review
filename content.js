@@ -101,7 +101,7 @@ const CONTENT = {
         'wishlist 1 — e.g. Tasmania & New Zealand',
         'wishlist 2 — e.g. good intern offers',
         'wishlist 3 — e.g. better luck in academics',
-        'wishlist 4 — e.g. pls a boyfriend',
+        'wishlist 4 — e.g. pls a good boyfriend',
       ],
     },
   ],
