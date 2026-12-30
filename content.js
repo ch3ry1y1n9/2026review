@@ -34,7 +34,7 @@ const CONTENT = {
         { src: '' },
         { src: '' },
       ],
-      body: 'beijing trip is with fam! shanghai trip with jongyau! bangkok trip with fam and i got to meet my thai friend met in Vancouver in 2025!',
+      body: 'beijing trip is with fam! shanghai trip with jongyau! bangkok trip with fam and i got to hangout with my thai friend met in Vancouver in 2025!',
     },
     {
       id: 'relationships',
@@ -90,7 +90,7 @@ const CONTENT = {
         { src: '' },
         { src: '' },
       ],
-      body: 'write a short letter to your future self.',
+      body: 'make everything better please!',
       resolutions: [
         'resolution 1 — e.g. sleep before 00:00',
         'resolution 2 — e.g. aim higher for GPA',
