@@ -53,7 +53,7 @@ const CONTENT = {
     {
       id: 'working',
       label: 'working',
-      item: 'badge',
+      item: 'mug',
       title: 'working',
       intro: 'badge on, coffee in hand.',
       highlight: '1 internship · 40 meetings · many coffees',
