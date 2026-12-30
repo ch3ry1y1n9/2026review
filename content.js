@@ -58,7 +58,7 @@ const CONTENT = {
       intro: 'how to not get caught by managers when i am playing with my fingers.',
       highlight: '2 internship · umm... · targets',
       photos: [
-        { src: '' },
+        { src: 'howden.jpg' },
         { src: '' },
         { src: '' },
       ],
