@@ -62,7 +62,7 @@ const CONTENT = {
         { src: '' },
         { src: '' },
       ],
-      body: 'feb - apr 2026 at insurance company marketing team, 85hkd+ lunch everyday shooooot and ... jun - aug 2026 at MTR KamTin operations performance team, extreme weather vip experience 2027 targets: BI or Operations or MarTech or whatever i want an internship, but i personally wish for credit card company analyst position',
+      body: 'feb - apr 2026 at insurance company marketing team, 85hkd+ lunch everyday shooooot... jun - aug 2026 at MTR KamTin operations performance team, extreme weather vip experience 2027 targets: BI or Operations or MarTech or whatever i want an internship, but i personally wish for credit card company analyst position',
     },
     {
       id: 'exchange',
