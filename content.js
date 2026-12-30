@@ -4,7 +4,7 @@ const CONTENT = {
     subtitle: 'a year in one suitcase',
     hint: 'click or press space to open',
     closingTag: 'see you in 2027',
-    closingLine: 'thanks for unpacking 2026 with me.',
+    closingLine: 'thanks for unpacking 2026 with me!',
   },
 
   sections: [
@@ -48,21 +48,21 @@ const CONTENT = {
         { src: '' },
         { src: '' },
       ],
-      body: 'meet thai friend in BKK! and finally LokJong and keep in touch with my fav 2 jongyaus <3 and ...',
+      body: 'meet thai friend in BKK! and finally LokJong and keep in touch with my fav 2 jongyaus <3 and... jump to work section',
     },
     {
       id: 'working',
       label: 'working',
       item: 'mug',
       title: 'working',
-      intro: 'badge on, coffee in hand.',
+      intro: 'how to not get caught by managers when i am playing with my fingers.',
       highlight: '2 internship · umm... · targets',
       photos: [
         { src: '' },
         { src: '' },
         { src: '' },
       ],
-      body: 'feb - apr 2026 at insurance company mkt team, 85hkd+ lunch everyday shooooot \n jun - aug 2026 at MTR KamTin operations performance team, extreme weather vip experience',
+      body: 'feb - apr 2026 at insurance company mkt team, 85hkd+ lunch everyday shooooot and ...     jun - aug 2026 at MTR KamTin operations performance team, extreme weather vip experience',
     },
     {
       id: 'exchange',
@@ -70,20 +70,20 @@ const CONTENT = {
       item: 'calendar',
       title: 'upcoming exchange',
       intro: 'the next chapter, already circled in red.',
-      highlight: 'departure 8feb2027 · havent planned anything pls help',
+      highlight: 'departure 8feb2027 · have not planned anything pls help',
       photos: [
         { src: '' },
         { src: '' },
         { src: '' },
       ],
-      body: 'super exicted and nervous! my first bday w/o my parents and is not in hk... managing life would be so much harder than econometrics and finance :< any ideas of what i should do? my mum say get a boyfriend lol...',
+      body: 'super exicted and nervous! my first bday w/o my parents and is not in hk... managing life would be so much harder than econometrics and finance :< any ideas for what i should try ? so my mum say get a boyfriend lol...',
     },
     {
       id: 'to2027',
       label: 'to 2027',
       item: 'plane',
       title: 'to 2027',
-      intro: 'a folded list for 2027.',
+      intro: 'a folded list for next year.',
       highlight: 'resolutions and wishes',
       photos: [
         { src: '' },
