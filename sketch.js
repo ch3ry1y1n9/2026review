@@ -111,10 +111,7 @@ const SK = {
 
   /* ---------------- ITEM DOODLES ---------------- */
 
-  /* Each item is drawn in a local 0..260 x 0..220 box, then placed with transform. */
-
   item(g, kind) {
-    const w = 260, h = 220;
     const wrap = SK.el('g', { transform: 'translate(0,0)' });
     g.appendChild(wrap);
 
@@ -126,8 +123,6 @@ const SK = {
       SK.line(wrap, 60, 90, 180, 90, SK.grey, 2, 0.6);
       SK.line(wrap, 60, 110, 200, 110, SK.grey, 2, 0.6);
       SK.text(wrap, '2026', 150, 150, 26, SK.ink);
-      SK.line(wrap, 210, 40, 230, 60, SK.gold, 3, 0.6);
-      SK.line(wrap, 215, 50, 235, 70, SK.gold, 3, 0.6);
     } else if (kind === 'boardingpass') {
       SK.rectFill(wrap, 15, 55, 230, 110, '#f4efe6');
       SK.rect(wrap, 15, 55, 230, 110, SK.ink, 3);
@@ -136,11 +131,9 @@ const SK = {
       SK.text(wrap, 'BOARDING', 85, 85, 20);
       SK.text(wrap, 'HKG → ???', 85, 120, 24);
       SK.line(wrap, 40, 145, 130, 145, SK.grey, 2, 0.6);
-      SK.circle(wrap, 190, 110, 18, SK.blue, 3);
     } else if (kind === 'letter') {
       SK.rectFill(wrap, 25, 70, 210, 120, '#f4efe6');
       SK.rect(wrap, 25, 70, 210, 120, SK.ink, 3);
-      // open flap
       const d = 'M25 70 L130 20 L235 70';
       wrap.appendChild(SK.el('path', { d, fill: '#f4efe6', stroke: SK.ink, 'stroke-width': 3, 'stroke-linejoin': 'round' }));
       SK.rectFill(wrap, 60, 40, 140, 90, '#ffffff');
@@ -148,20 +141,18 @@ const SK = {
       SK.line(wrap, 75, 70, 185, 70, SK.grey, 2, 0.6);
       SK.line(wrap, 75, 88, 185, 88, SK.grey, 2, 0.6);
       SK.line(wrap, 75, 106, 150, 106, SK.grey, 2, 0.6);
-      SK.heart(wrap, 200, 55, 16);
       SK.rect(wrap, 150, 80, 20, 24, SK.ink, 2);
-    } else if (kind === 'badge') {
-      SK.line(wrap, 130, 10, 130, 50, SK.ink, 3, 0.4);
-      SK.circle(wrap, 130, 20, 8, SK.ink, 3);
-      SK.rectFill(wrap, 55, 55, 150, 140, '#f4efe6');
-      SK.rect(wrap, 55, 55, 150, 140, SK.ink, 3);
-      SK.rectFill(wrap, 75, 75, 60, 70, '#dcd6ca');
-      SK.rect(wrap, 75, 75, 60, 70, SK.ink, 2);
-      SK.circle(wrap, 105, 100, 14, SK.ink, 2);
-      SK.line(wrap, 145, 90, 190, 90, SK.ink, 2, 0.5);
-      SK.line(wrap, 145, 110, 185, 110, SK.ink, 2, 0.5);
-      SK.rectFill(wrap, 145, 130, 45, 14, SK.blue);
-      SK.line(wrap, 55, 160, 205, 160, SK.red, 3, 0.4);
+    } else if (kind === 'mug') {
+      // coffee mug
+      SK.rectFill(wrap, 60, 70, 120, 120, '#f4efe6');
+      SK.rect(wrap, 60, 70, 120, 120, SK.ink, 3);
+      SK.circle(wrap, 190, 130, 30, SK.ink, 3);
+      SK.line(wrap, 60, 95, 180, 95, SK.ink, 2, 0.5);
+      SK.text(wrap, 'work', 120, 140, 26);
+      // steam
+      SK.line(wrap, 95, 55, 105, 40, SK.grey, 2, 0.6);
+      SK.line(wrap, 125, 55, 135, 40, SK.grey, 2, 0.6);
+      SK.line(wrap, 155, 55, 165, 40, SK.grey, 2, 0.6);
     } else if (kind === 'calendar') {
       SK.rectFill(wrap, 35, 40, 190, 150, '#f4efe6');
       SK.rect(wrap, 35, 40, 190, 150, SK.ink, 3);
@@ -171,7 +162,6 @@ const SK = {
       }
       SK.circle(wrap, 170, 125, 12, SK.red, 3);
       SK.text(wrap, 'DEPART', 130, 210, 16, SK.red);
-      // clipped tag
       SK.rectFill(wrap, 195, 20, 55, 26, '#f4efe6');
       SK.rect(wrap, 195, 20, 55, 26, SK.ink, 2);
       SK.text(wrap, '2027', 222, 34, 14);
@@ -183,9 +173,6 @@ const SK = {
       SK.line(wrap, 150, 130, 230, 70, SK.ink, 2, 0.5);
       SK.line(wrap, 70, 115, 150, 95, SK.grey, 2, 0.6);
       SK.line(wrap, 80, 130, 160, 110, SK.grey, 2, 0.6);
-      SK.text(wrap, 'to 2027', 105, 150, 18, SK.red);
-      SK.line(wrap, 200, 190, 240, 200, SK.gold, 2, 0.6);
-      SK.star(wrap, 230, 60, 12);
     }
   },
 };
