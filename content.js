@@ -28,7 +28,7 @@ const CONTENT = {
       item: 'boardingpass',
       title: 'travelling',
       intro: 'places that made the year feel bigger.',
-      highlight: 'Beijing · Shanghai · Bangkok',
+      highlight: 'Qingyuan · Beijing · Shanghai · Bangkok',
       photos: [
         { src: '' },
         { src: '' },
