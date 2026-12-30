@@ -62,7 +62,7 @@ const CONTENT = {
         { src: '' },
         { src: '' },
       ],
-      body: 'feb - apr 2026 at insurance company mkt team, 85hkd+ lunch everyday shooooot and ...     jun - aug 2026 at MTR KamTin operations performance team, extreme weather vip experience',
+      body: 'feb - apr 2026 at insurance company marketing team, 85hkd+ lunch everyday shooooot and ... jun - aug 2026 at MTR KamTin operations performance team, extreme weather vip experience',
     },
     {
       id: 'exchange',
