@@ -13,7 +13,7 @@ const CONTENT = {
       label: 'studying',
       item: 'textbook',
       title: 'studying',
-      intro: 'hate HKU as always, omg y3 hit and somehow surviving.',
+      intro: 'hate HKU queues as always, omg y3 hit and somehow surviving.',
       highlight: 'hell FINA1310 · got scholarship · exchange in usyd!',
       photos: [
         { src: ''},
@@ -94,11 +94,11 @@ const CONTENT = {
       resolutions: [
         'resolution 1 — e.g. sleep before 1am',
         'resolution 2 — e.g. aim higher for GPA',
-        'resolution 3 — e.g. call home daily during exchange',
+        'resolution 3 — e.g. keep contact w/ loved ones',
         'resolution 4 — e.g. go outside and touch grass',
       ],
       wishlist: [
-        'wishlist 1 — e.g. Tasmania',
+        'wishlist 1 — e.g. Tasmania & New Zealand',
         'wishlist 2 — e.g. good intern offers',
         'wishlist 3 — e.g. better luck in academics',
         'wishlist 4 — e.g. pls a boyfriend',
