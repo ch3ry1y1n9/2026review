@@ -116,19 +116,29 @@ const SK = {
     g.appendChild(wrap);
 
     if (kind === 'textbook') {
-      SK.rectFill(wrap, 20, 30, 200, 160, '#f4efe6');
-      SK.rect(wrap, 20, 30, 200, 160, SK.ink, 3);
-      SK.line(wrap, 40, 30, 40, 190, SK.red, 4, 0.4);
-      SK.line(wrap, 60, 70, 200, 70, SK.grey, 2, 0.6);
-      SK.line(wrap, 60, 90, 180, 90, SK.grey, 2, 0.6);
-      SK.line(wrap, 60, 110, 200, 110, SK.grey, 2, 0.6);
-      SK.text(wrap, '2026', 150, 150, 26, SK.ink);
+      // open book, two pages
+      // left page
+      SK.rectFill(wrap, 20, 50, 110, 130, '#f4efe6');
+      SK.rect(wrap, 20, 50, 110, 130, SK.ink, 3);
+      // right page
+      SK.rectFill(wrap, 130, 50, 110, 130, '#f4efe6');
+      SK.rect(wrap, 130, 50, 110, 130, SK.ink, 3);
+      // spine
+      SK.line(wrap, 130, 50, 130, 180, SK.ink, 3, 0.4);
+      // page lines
+      SK.line(wrap, 40, 80, 110, 80, SK.grey, 2, 0.6);
+      SK.line(wrap, 40, 100, 110, 100, SK.grey, 2, 0.6);
+      SK.line(wrap, 40, 120, 100, 120, SK.grey, 2, 0.6);
+      SK.line(wrap, 150, 80, 220, 80, SK.grey, 2, 0.6);
+      SK.line(wrap, 150, 100, 220, 100, SK.grey, 2, 0.6);
+      SK.line(wrap, 150, 120, 210, 120, SK.grey, 2, 0.6);
+      SK.text(wrap, '2026', 185, 160, 22, SK.ink);
     } else if (kind === 'boardingpass') {
       SK.rectFill(wrap, 15, 55, 230, 110, '#f4efe6');
       SK.rect(wrap, 15, 55, 230, 110, SK.ink, 3);
       SK.line(wrap, 165, 55, 165, 165, SK.ink, 2, 0.5);
       for (let i = 0; i < 6; i++) SK.line(wrap, 175 + i * 8, 80, 175 + i * 8, 140, SK.ink, 2 + (i % 2), 0);
-      SK.text(wrap, 'BOARDING', 85, 85, 20);
+      SK.text(wrap, 'BOARDING', 85, 85, 20, SK.blue);
       SK.text(wrap, 'HKG → ???', 85, 120, 24);
       SK.line(wrap, 40, 145, 130, 145, SK.grey, 2, 0.6);
     } else if (kind === 'letter') {
@@ -143,10 +153,11 @@ const SK = {
       SK.line(wrap, 75, 106, 150, 106, SK.grey, 2, 0.6);
       SK.rect(wrap, 150, 80, 20, 24, SK.ink, 2);
     } else if (kind === 'mug') {
-      // coffee mug
+      // handle behind body
+      SK.circle(wrap, 190, 130, 30, SK.ink, 3);
+      // mug body over handle
       SK.rectFill(wrap, 60, 70, 120, 120, '#f4efe6');
       SK.rect(wrap, 60, 70, 120, 120, SK.ink, 3);
-      SK.circle(wrap, 190, 130, 30, SK.ink, 3);
       SK.line(wrap, 60, 95, 180, 95, SK.ink, 2, 0.5);
       SK.text(wrap, 'work', 120, 140, 26);
       // steam
@@ -161,12 +172,13 @@ const SK = {
         SK.line(wrap, 55 + c * 34, 95 + r * 30, 75 + c * 34, 95 + r * 30, SK.grey, 2, 0.4);
       }
       SK.circle(wrap, 170, 125, 12, SK.red, 3);
-      SK.text(wrap, 'DEPART', 130, 210, 16, SK.red);
+      SK.text(wrap, '8 Feb 2027', 130, 210, 16, SK.red);
       SK.rectFill(wrap, 195, 20, 55, 26, '#f4efe6');
       SK.rect(wrap, 195, 20, 55, 26, SK.ink, 2);
       SK.text(wrap, '2027', 222, 34, 14);
       SK.circle(wrap, 195, 33, 5, SK.ink, 2);
     } else if (kind === 'plane') {
+      SK.text(wrap, 'To 2027', 130, 30, 22, SK.ink);
       const d = 'M30 120 L230 70 L150 130 L140 180 L110 140 Z';
       wrap.appendChild(SK.el('path', { d, fill: '#f4efe6', stroke: SK.ink, 'stroke-width': 3, 'stroke-linejoin': 'round' }));
       SK.line(wrap, 30, 120, 140, 180, SK.ink, 2, 0.5);
