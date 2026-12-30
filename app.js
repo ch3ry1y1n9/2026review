@@ -126,8 +126,8 @@ function renderSection() {
   SK.item(g, s.item);
 
   SK.text(scene, s.title, 420, 70, 46, SK.ink, 'left');
-  SK.text(scene, s.intro, 420, 110, 24, SK.grey, 'left');
-  SK.text(scene, s.highlight, 420, 145, 22, SK.gold, 'left');
+  SK.wrap(scene, s.intro, 420, 110, 800, 24, SK.grey, 30);
+  SK.wrap(scene, s.highlight, 420, 145, 800, 22, SK.gold, 28);
 
   const n = s.photos.length;
   const pw = 230, ph = 180;
@@ -152,7 +152,7 @@ function renderSection() {
     SK.text(scene, p.caption, px + pw / 2, py + ph - 16, 16, SK.ink);
   });
 
-  SK.text(scene, s.body, 420, 420, 20, SK.ink, 'left');
+  SK.wrap(scene, s.body, 420, 420, 800, 20, SK.ink, 26);
 
   if (s.resolutions) {
     SK.text(scene, 'resolutions', 420, 470, 22, SK.red, 'left');
