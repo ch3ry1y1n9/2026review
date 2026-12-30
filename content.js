@@ -1,7 +1,7 @@
 const CONTENT = {
   cover: {
     tag: 'Dear 2026',
-    subtitle: 'a year in one bag',
+    subtitle: 'a year in one suitcase',
     hint: 'click or press space to open',
     closingTag: 'see you in 2027',
     closingLine: 'thanks for unpacking the year with me.',
