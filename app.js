@@ -96,10 +96,10 @@ function renderSuitcase() {
   SK.rect(scene, 390, 250, 500, 300, SK.ink, 4);
 
   // items in a flat-lay, 3 columns x 2 rows
-  const cols = 3;
+  const itemCols = 3;
   CONTENT.sections.forEach((s, i) => {
-    const col = i % cols;
-    const row = Math.floor(i / cols);
+    const col = i % itemCols;
+    const row = Math.floor(i / itemCols);
     const x = 415 + col * 155;
     const y = 265 + row * 145;
     const tilt = (i % 2 === 0 ? -4 : 5) + (i % 3) * 1.5;
