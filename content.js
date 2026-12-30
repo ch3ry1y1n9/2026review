@@ -4,7 +4,7 @@ const CONTENT = {
     subtitle: 'a year in one suitcase',
     hint: 'click or press space to open',
     closingTag: 'see you in 2027',
-    closingLine: 'thanks for unpacking the year with me.',
+    closingLine: 'thanks for unpacking year 2026 with me.',
   },
 
   sections: [
