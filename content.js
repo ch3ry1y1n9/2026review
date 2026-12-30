@@ -20,7 +20,11 @@ const CONTENT = {
         { src: ''},
         { src: ''},
       ],
-      body: 'write a short paragraph about what studying looked like this year. what was hard, what clicked, what you are proud of.',
+      body: 'i dropped FINA1310 (that is an intro course" 
+        duh i failed the midterm with a 48 out of 100 that is my first time in my life failing an exam. 
+        and i got C for comp2113 with an 81 wltf y2s1 sucks and my GPA stuck at the same level GG...
+        y3s1 is full of presentations, 5 in a row, day day no sleep arghhhhhh! 
+        lucky to have a scholarship but all gone for applying aus visa???',
     },
     {
       id: 'travelling',
@@ -34,7 +38,7 @@ const CONTENT = {
         { src: ''},
         { src: ''},
       ],
-      body: 'write about the trips, the people you went with, and the one moment you still think about.',
+      body: 'beijing trip is with fam! shanghai trip with jongyau! bangkok trip with fam and i got to meet my thai friend met in Vancouver in 2025! ',
     },
     {
       id: 'relationships',
@@ -42,13 +46,13 @@ const CONTENT = {
       item: 'letter',
       title: 'relationships',
       intro: 'the people who kept the year special.',
-      highlight: 'new friends · orchestra · family',
+      highlight: 'friends · orchestra · family',
       photos: [
         { src: ''},
         { src: ''},
         { src: ''},
       ],
-      body: 'write about the relationships that mattered this year — friends, family, or someone new.',
+      body: 'meet thai friend in BKK! and finally LokJong and keep in touch with my fav 2 jongyaus <3 and ...',
     },
     {
       id: 'working',
