@@ -20,8 +20,7 @@ const CONTENT = {
         { src: ''},
         { src: ''},
       ],
-      body: 'i dropped FINA1310 (that is an intro course" 
-        duh i failed the midterm with a 48 out of 100 that is my first time in my life failing an exam. 
+      body: 'i dropped FINA1310 (that is an intro course) duh i failed the midterm with a 48 out of 100 that is my first time in my life failing an exam. 
         and i got C for comp2113 with an 81 wltf y2s1 sucks and my GPA stuck at the same level GG...
         y3s1 is full of presentations, 5 in a row, day day no sleep arghhhhhh! 
         lucky to have a scholarship but all gone for applying aus visa???',
