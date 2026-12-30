@@ -161,9 +161,9 @@ function renderSection() {
     s.wishlist.forEach((w, i) => SK.text(scene, '· ' + w, 820, 500 + i * 26, 18, SK.ink, 'left'));
   }
 
-  SK.text(scene, 'repack', 66, 660, 26);
-  SK.line(scene, 30, 678, 120, 678, SK.ink, 2, 0.6);
-  addClick(20, 635, 140, 60, () => { G.screen = 'suitcase'; });
+  SK.text(scene, 'review others', 80, 660, 24);
+  SK.line(scene, 20, 678, 150, 678, SK.ink, 2, 0.6);
+  addClick(10, 635, 170, 60, () => { G.screen = 'suitcase'; });
 }
 
 /* ---------------- CLOSING ---------------- */
