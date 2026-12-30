@@ -92,7 +92,7 @@ const CONTENT = {
       ],
       body: 'write a short letter to your future self.',
       resolutions: [
-        'resolution 1 — e.g. sleep before 1am',
+        'resolution 1 — e.g. sleep before 00:00',
         'resolution 2 — e.g. aim higher for GPA',
         'resolution 3 — e.g. keep contact w/ loved ones',
         'resolution 4 — e.g. go outside and touch grass',
