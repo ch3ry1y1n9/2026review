@@ -14,7 +14,7 @@ const CONTENT = {
       item: 'textbook',
       title: 'studying',
       intro: 'hate HKU as always, omg y3 hit and somehow surviving.',
-      highlight: 'hell FINA1310 · got scholarships! · exchange in usyd!',
+      highlight: 'hell FINA1310 · got scholarship · exchange in usyd!',
       photos: [
         { src: ''},
         { src: ''},
@@ -28,7 +28,7 @@ const CONTENT = {
       item: 'boardingpass',
       title: 'travelling',
       intro: 'places that made the year feel bigger.',
-      highlight: '3 trips · 2 new countries · 1 missed train',
+      highlight: 'Beijing · Shanghai · Bangkok',
       photos: [
         { src: ''},
         { src: ''},
@@ -41,8 +41,8 @@ const CONTENT = {
       label: 'relationships',
       item: 'letter',
       title: 'relationships',
-      intro: 'the people who kept the year soft.',
-      highlight: 'old friends · new friends · one long letter',
+      intro: 'the people who kept the year special.',
+      highlight: 'new friends · orchestra · family',
       photos: [
         { src: ''},
         { src: ''},
@@ -56,7 +56,7 @@ const CONTENT = {
       item: 'mug',
       title: 'working',
       intro: 'badge on, coffee in hand.',
-      highlight: '1 internship · 40 meetings · many coffees',
+      highlight: '2 internship · umm... · targets',
       photos: [
         { src: ''},
         { src: ''},
@@ -70,7 +70,7 @@ const CONTENT = {
       item: 'calendar',
       title: 'upcoming exchange',
       intro: 'the next chapter, already circled in red.',
-      highlight: 'departure 2027 · 1 suitcase · many unknowns',
+      highlight: 'departure 8feb2027 · havent planned anything pls help',
       photos: [
         { src: ''},
         { src: ''},
@@ -83,8 +83,8 @@ const CONTENT = {
       label: 'to 2027',
       item: 'plane',
       title: 'to 2027',
-      intro: 'a folded list for the year ahead.',
-      highlight: '3 resolutions · 3 wishes · 1 word',
+      intro: 'a folded list for 2027.',
+      highlight: 'resolutions and wishes',
       photos: [
         { src: ''},
         { src: ''},
@@ -93,13 +93,15 @@ const CONTENT = {
       body: 'write a short letter to your future self.',
       resolutions: [
         'resolution 1 — e.g. sleep before 1am',
-        'resolution 2 — e.g. say yes more',
-        'resolution 3 — e.g. call home weekly',
+        'resolution 2 — e.g. aim higher for GPA',
+        'resolution 3 — e.g. call home daily during exchange',
+        'resolution 4 — e.g. go outside and touch grass',
       ],
       wishlist: [
-        'wishlist 1 — e.g. see the northern lights',
-        'wishlist 2 — e.g. run a half marathon',
-        'wishlist 3 — e.g. host a dinner',
+        'wishlist 1 — e.g. Tasmania',
+        'wishlist 2 — e.g. good intern offers',
+        'wishlist 3 — e.g. better luck in academics',
+        'wishlist 4 — e.g. pls a boyfriend',
       ],
     },
   ],
