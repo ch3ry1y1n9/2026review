@@ -17,6 +17,10 @@ function addClick(x, y, w, h, action) {
   G.buttons.push({ x, y, w, h, action });
 }
 
+function allReviewed() {
+  return CONTENT.sections.every(s => G.visited[s.id]);
+}
+
 /* ---------------- COVER ---------------- */
 
 function drawSuitcaseShell(g) {
@@ -96,12 +100,13 @@ function renderSuitcase() {
 
   SK.text(scene, 'click an item to unpack', 640, 600, 22, SK.grey);
 
-  SK.text(scene, 'repack', 646, 660, 26);
-  SK.line(scene, 590, 678, 690, 678, SK.ink, 2, 0.6);
-  addClick(540, 635, 200, 60, () => { G.screen = 'closing'; });
+  if (allReviewed()) {
+    SK.text(scene, 'all reviewed', 646, 660, 26);
+    SK.line(scene, 590, 678, 690, 678, SK.ink, 2, 0.6);
+    addClick(540, 635, 200, 60, () => { G.screen = 'closing'; });
+  }
 
   SK.text(scene, 'back to landing', 120, 660, 22, SK.grey);
-  SK.line(scene, 60, 678, 180, 678, SK.ink, 2, 0.6);
   addClick(40, 635, 170, 60, () => {
     G.visited = {};
     G.sectionId = null;
@@ -170,9 +175,11 @@ function renderClosing() {
   drawSuitcaseShell(g);
 
   SK.text(g, CONTENT.cover.closingLine, 640, 600, 30);
-  SK.text(g, 'back to cover', 640, 660, 20, SK.grey);
-  addClick(540, 635, 200, 50, () => {
+
+  SK.text(scene, 'back to cover', 640, 680, 20, SK.grey);
+  addClick(540, 650, 200, 60, () => {
     G.visited = {};
+    G.sectionId = null;
     G.screen = 'cover';
   });
 }
@@ -214,12 +221,11 @@ window.addEventListener('keydown', e => {
     e.preventDefault();
     if (G.screen === 'cover') G.screen = 'suitcase';
     else if (G.screen === 'section') G.screen = 'suitcase';
-    else if (G.screen === 'suitcase') G.screen = 'closing';
-    else if (G.screen === 'closing') { G.visited = {}; G.screen = 'cover'; }
+    else if (G.screen === 'suitcase' && allReviewed()) G.screen = 'closing';
   } else if (e.code === 'ArrowLeft' || e.code === 'Escape') {
     e.preventDefault();
     if (G.screen === 'section') G.screen = 'suitcase';
-    else if (G.screen === 'closing') G.screen = 'suitcase';
+    else if (G.screen === 'closing') { G.visited = {}; G.screen = 'cover'; }
   }
 });
 
