@@ -62,7 +62,7 @@ const CONTENT = {
         { src: '' },
         { src: '' },
       ],
-      body: 'write about the job, the team, and what you learned about work this year.',
+      body: 'feb - apr 2026 at insurance company mkt team, 85hkd+ lunch everyday shooooot \n jun - aug 2026 at MTR KamTin operations performance team, extreme weather vip experience',
     },
     {
       id: 'exchange',
@@ -76,7 +76,7 @@ const CONTENT = {
         { src: '' },
         { src: '' },
       ],
-      body: 'write about where you are going, what you are excited about, and what you are nervous about.',
+      body: 'super exicted and nervous! my first bday w/o my parents and is not in hk... managing life would be so much harder than econometrics and finance :< any ideas of what i should do? my mum say get a boyfriend lol...',
     },
     {
       id: 'to2027',
