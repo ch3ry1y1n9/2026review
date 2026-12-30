@@ -117,15 +117,11 @@ const SK = {
 
     if (kind === 'textbook') {
       // open book, two pages
-      // left page
       SK.rectFill(wrap, 20, 50, 110, 130, '#f4efe6');
       SK.rect(wrap, 20, 50, 110, 130, SK.ink, 3);
-      // right page
       SK.rectFill(wrap, 130, 50, 110, 130, '#f4efe6');
       SK.rect(wrap, 130, 50, 110, 130, SK.ink, 3);
-      // spine
       SK.line(wrap, 130, 50, 130, 180, SK.ink, 3, 0.4);
-      // page lines
       SK.line(wrap, 40, 80, 110, 80, SK.grey, 2, 0.6);
       SK.line(wrap, 40, 100, 110, 100, SK.grey, 2, 0.6);
       SK.line(wrap, 40, 120, 100, 120, SK.grey, 2, 0.6);
@@ -165,6 +161,7 @@ const SK = {
       SK.line(wrap, 125, 55, 135, 40, SK.grey, 2, 0.6);
       SK.line(wrap, 155, 55, 165, 40, SK.grey, 2, 0.6);
     } else if (kind === 'calendar') {
+      SK.text(wrap, 'to Sydney', 130, 22, 20, SK.blue);
       SK.rectFill(wrap, 35, 40, 190, 150, '#f4efe6');
       SK.rect(wrap, 35, 40, 190, 150, SK.ink, 3);
       SK.line(wrap, 35, 75, 225, 75, SK.ink, 2, 0.5);
